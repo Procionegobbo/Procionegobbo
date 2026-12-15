@@ -19,7 +19,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Senior+developer+with+a+passion+for+Laravel;Now+moving+towards+Go;Always+trying+to+learn+new+things" alt="Typing SVG" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=16&pause=1000&color=F78310&background=FF991600&center=true&vCenter=true&multiline=true&repeat=false&width=435&lines=Senior+developer;Always+learning+and+exploring" alt="Typing SVG" /></a>
 
 </div>
 
