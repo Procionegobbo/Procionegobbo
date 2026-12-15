@@ -27,9 +27,8 @@
 
 ## 👨‍💻 About me
 
-- 🔭 I'm currently working on various projects at [FitprimeLabs](https://github.com/FitprimeLabs) and [Wellhub](https://github.com/gympass)
-- 🐘 Senior developer with a strong background in **Laravel / PHP**
-- 🐹 Currently moving towards **Go**
+- 🔭 I'm currently working on various projects in [Wellhub](https://github.com/gympass)
+- 🐘 Senior developer with a strong background in **Laravel / PHP**, now working mostly on **Go** microservices
 - 🌱 Currently exploring event-driven architecture, design patterns, and agentic / spec-driven coding
 - 🎲 Game master & worldbuilder since 1985
 
